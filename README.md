@@ -439,5 +439,6 @@ Finally, the chat service saves the interaction as a session with user and assis
 - Add Flutter client source in `frontend/` with secure token storage and API integration.
 - Add CI/CD for tests, Docker image build, and deploy previews.
 - Add observability integration with OpenTelemetry or a managed log platform.
-#   N u t r i L a b e l _ v 1  
+#   N u t r i L a b e l _ v 1 
+ 
  
